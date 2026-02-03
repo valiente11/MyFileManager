@@ -40,6 +40,7 @@ and efficient file management capabilities.
 
 ## Status
 🟢 **Live & Published Application**
+https://apps.microsoft.com/detail/9PLLRHZF4DMD?hl=neutral&gl=TR&ocid=pdpshare
 
 
 
